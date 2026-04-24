@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "open in finder.md",
+                "file": "CLAUDE.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "open in finder"
+              "title": "CLAUDE"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "open in finder.md",
+                "file": "CLAUDE.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for open in finder"
+              "title": "Backlinks for CLAUDE"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "open in finder.md",
+                "file": "CLAUDE.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from open in finder"
+              "title": "Outgoing links from CLAUDE"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "open in finder.md",
+                "file": "CLAUDE.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of open in finder"
+              "title": "Outline of CLAUDE"
             }
           }
         ]
@@ -186,9 +186,10 @@
   },
   "active": "d3d2efa7a3ee0876",
   "lastOpenFiles": [
+    "CLAUDE-CODE-SETUP-PROMPT.md",
     "Hello second brain.md",
-    "open in finder.md",
     "About this vault.md",
+    "open in finder.md",
     "CLAUDE.md",
     "README.md"
   ]
