@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CLAUDE.md",
+                "file": "CLAUDE-CODE-SETUP-PROMPT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CLAUDE"
+              "title": "CLAUDE-CODE-SETUP-PROMPT"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "CLAUDE.md",
+                "file": "CLAUDE-CODE-SETUP-PROMPT.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for CLAUDE"
+              "title": "Backlinks for CLAUDE-CODE-SETUP-PROMPT"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "CLAUDE.md",
+                "file": "CLAUDE-CODE-SETUP-PROMPT.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from CLAUDE"
+              "title": "Outgoing links from CLAUDE-CODE-SETUP-PROMPT"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CLAUDE.md",
+                "file": "CLAUDE-CODE-SETUP-PROMPT.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of CLAUDE"
+              "title": "Outline of CLAUDE-CODE-SETUP-PROMPT"
             }
           }
         ]
@@ -186,6 +186,7 @@
   },
   "active": "d3d2efa7a3ee0876",
   "lastOpenFiles": [
+    "CLAUDE.md",
     "Wyatt Austin Consulting/Projects/Glitterbomb-Garden",
     "Wyatt Austin Consulting/Projects",
     "Wyatt Austin Consulting/Org/00 - Org Chart.md",
@@ -202,7 +203,6 @@
     "Hello second brain.md",
     "About this vault.md",
     "open in finder.md",
-    "CLAUDE.md",
     "README.md"
   ]
 }
