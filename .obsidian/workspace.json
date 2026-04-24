@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Hello second brain.md",
+                "file": "open in finder.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hello second brain"
+              "title": "open in finder"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Hello second brain.md",
+                "file": "open in finder.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Hello second brain"
+              "title": "Backlinks for open in finder"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Hello second brain.md",
+                "file": "open in finder.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Hello second brain"
+              "title": "Outgoing links from open in finder"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Hello second brain.md",
+                "file": "open in finder.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Hello second brain"
+              "title": "Outline of open in finder"
             }
           }
         ]
@@ -186,9 +186,10 @@
   },
   "active": "d3d2efa7a3ee0876",
   "lastOpenFiles": [
+    "Hello second brain.md",
+    "open in finder.md",
     "About this vault.md",
     "CLAUDE.md",
-    "Hello second brain.md",
     "README.md"
   ]
 }
