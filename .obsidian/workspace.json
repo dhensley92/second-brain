@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CLAUDE-CODE-SETUP-PROMPT.md",
+                "file": "Wyatt Austin Consulting/Org/Roadmap.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CLAUDE-CODE-SETUP-PROMPT"
+              "title": "Roadmap"
             }
           }
         ]
@@ -184,8 +184,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ea08e79141f63e91",
+  "active": "d3d2efa7a3ee0876",
   "lastOpenFiles": [
+    "CLAUDE-CODE-SETUP-PROMPT.md",
     "GLITTERBOMB-GARDEN-PROJECT-PLAN.md",
     "CLAUDE.md",
     "Wyatt Austin Consulting/Projects/Glitterbomb-Garden",
@@ -200,7 +201,6 @@
     "Wyatt Austin Consulting/Org/Agents",
     "Wyatt Austin Consulting/Org",
     "Wyatt Austin Consulting",
-    "CLAUDE-CODE-SETUP-PROMPT.md",
     "Hello second brain.md",
     "About this vault.md",
     "open in finder.md",
