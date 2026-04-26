@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Wyatt Austin Consulting/Org/Roadmap.md",
+                "file": "Wyatt Austin Consulting/Projects/Glitterbomb Garden/Designs/glinda-world-v2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Roadmap"
+              "title": "glinda-world-v2"
             }
           }
         ]
@@ -186,12 +186,14 @@
   },
   "active": "d3d2efa7a3ee0876",
   "lastOpenFiles": [
+    "Wyatt Austin Consulting/Org/Roadmap.md",
+    "Wyatt Austin Consulting/Org/00 - Org Chart.md",
+    "Wyatt Austin Consulting/Org/Decisions/2026-04-25 — Morrible Hired as PM-COO.md",
     "CLAUDE-CODE-SETUP-PROMPT.md",
     "GLITTERBOMB-GARDEN-PROJECT-PLAN.md",
     "CLAUDE.md",
     "Wyatt Austin Consulting/Projects/Glitterbomb-Garden",
     "Wyatt Austin Consulting/Projects",
-    "Wyatt Austin Consulting/Org/00 - Org Chart.md",
     "Wyatt Austin Consulting/Org/Agents/05 - Boq (QA).md",
     "Wyatt Austin Consulting/Org/Agents/03 - Elphaba (Designer).md",
     "Wyatt Austin Consulting/Org/Agents/04 - Fiyero (Developer).md",
