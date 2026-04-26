@@ -7,7 +7,7 @@ date: 2026-04-26
 status: shipped-iteration-1
 iterations:
   - { date: 2026-04-25, commit: 2866df8, by: Fiyero, scope: initial 44-piece build }
-  - { date: 2026-04-26, commit: pending,  by: Wizard (direct patch), scope: founder feedback — perf, lighting, chandelier }
+  - { date: 2026-04-26, commit: 8b30374,  by: Wizard (direct patch), scope: founder feedback — perf, lighting, chandelier }
 game-file: /Users/danahensley/Desktop/glitterbomb-garden/games/wicked-tycoon/index.html
 ---
 
@@ -120,5 +120,5 @@ All 44 `glv2*` build functions implemented. No fallbacks to `defaultHouse`. Stat
 
 ### Commit
 
-`feat: Glinda v2 iteration 1 — perf fix, label gating, lighting, chandelier ceiling-mount` (commit hash recorded after push)
+[`8b30374`](https://github.com/dhensley92/glitterbomb-garden/commit/8b30374) — `feat: Glinda v2 iteration 1 — perf, label gating, lighting, chandelier`. 41 insertions, 24 deletions, 1 file. Live on Cloudflare ~60s after push.
 
