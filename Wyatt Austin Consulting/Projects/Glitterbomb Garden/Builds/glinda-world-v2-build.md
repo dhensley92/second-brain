@@ -4,7 +4,10 @@ build: Glinda World v2 — Bubble Palace
 task: WYA-19
 builder: Fiyero
 date: 2026-04-26
-status: ready-for-qa
+status: shipped-iteration-1
+iterations:
+  - { date: 2026-04-25, commit: 2866df8, by: Fiyero, scope: initial 44-piece build }
+  - { date: 2026-04-26, commit: pending,  by: Wizard (direct patch), scope: founder feedback — perf, lighting, chandelier }
 game-file: /Users/danahensley/Desktop/glitterbomb-garden/games/wicked-tycoon/index.html
 ---
 
