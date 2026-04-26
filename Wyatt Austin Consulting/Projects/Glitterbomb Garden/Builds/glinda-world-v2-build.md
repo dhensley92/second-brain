@@ -8,6 +8,7 @@ status: shipped-iteration-1
 iterations:
   - { date: 2026-04-25, commit: 2866df8, by: Fiyero, scope: initial 44-piece build }
   - { date: 2026-04-26, commit: 8b30374,  by: Wizard (direct patch), scope: founder feedback — perf, lighting, chandelier }
+  - { date: 2026-04-26, commit: bf98803,  by: Wizard (direct patch), scope: lighting tune, label-by-count, +8 pieces, 2x income, chandelier detail }
 game-file: /Users/danahensley/Desktop/glitterbomb-garden/games/wicked-tycoon/index.html
 ---
 
