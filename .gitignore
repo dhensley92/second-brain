@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Obsidian workspace state (not vault content)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Claude Code worktrees (sandbox folders, never vault content)
+.claude/worktrees/
+
+# Nested code repos — code lives in ~/Desktop/glitterbomb-garden, not in the vault
+Wyatt Austin Consulting/Projects/glitterbomb-garden/
+**/glitterbomb-garden/.git/
+
+# Backups & duplicates
+*.copy
+* copy
+* copy.md
+
+# Logs / temp
+*.log
+*.tmp
