@@ -1,12 +1,15 @@
 ---
 project: Glitterbomb Garden
 title: Glinda World v2 — Iteration 1 (Founder Feedback)
-status: ready-for-build
+status: shipped
 priority: high
 parent-spec: glinda-world-v2.md
 author: Founder (Dana) — captured by Wizard
 created: 2026-04-26
-handoff: Fiyero (direct) OR Morrible (pipeline)
+shipped: 2026-04-26
+path-taken: A (direct patch by Wizard)
+build-log: Builds/glinda-world-v2-build.md (Iteration 1 section)
+handoff: Founder playtest (live)
 ---
 
 # Glinda World v2 — Iteration 1

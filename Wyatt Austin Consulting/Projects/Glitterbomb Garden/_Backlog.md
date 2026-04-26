@@ -8,6 +8,7 @@ _No active tasks — all pipeline work complete_
 
 | # | Task | Shipped | Notes |
 |---|------|---------|-------|
+| WYA-21 | Glinda v2 Iteration 1 — perf, labels, lighting, chandelier | 2026-04-26 | Direct patch by Wizard. Founder feedback path A. See `Designs/glinda-world-v2-iteration-1.md` and Builds doc. |
 | WYA-20 | QA: Glinda World v2 — Boq sign-off | 2026-04-25 | All 9 checklist points passed |
 | WYA-19 | BUILD: Glinda World v2 interior room | 2026-04-25 | 44 pieces, 8 zones, interior mode — commit 2866df8 |
 | WYA-18 | BRIEF: Review glinda-world-v2 spec and issue Fiyero build brief | 2026-04-25 | Elphaba spec complete, brief issued |

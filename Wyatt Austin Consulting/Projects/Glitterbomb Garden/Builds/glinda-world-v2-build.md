@@ -70,3 +70,55 @@ All 44 `glv2*` build functions implemented. No fallbacks to `defaultHouse`. Stat
 8. **Player bounds** — player should not be able to walk through walls (bounds ±11 x, ±9 z).
 9. **Save/load** — buy several items, refresh page, confirm purchases persist.
 10. **iPad Safari** — no hover states anywhere in purchase flow; all interaction is walk-to-pad.
+
+---
+
+## Iteration 1 — 2026-04-26 (Direct patch by Wizard)
+
+**Trigger:** Founder playtest of commit `2866df8` reported (1) sluggish framerate at scene start that improved as items were purchased, (2) all 44 price-card labels visible at once cluttering the screen, and (3) the fully-built room not reading as the Wicked dorm — chandelier on the floor, washed-out walls, weak silhouettes. See `Designs/glinda-world-v2-iteration-1.md` for full feedback brief.
+
+### Changes (game-file: `games/wicked-tycoon/index.html`)
+
+| Area | Before | After | Why |
+|------|--------|-------|-----|
+| Buy pad lighting | Each of 44 pads had its own `PointLight(0.9, range=7)` — 44 dynamic lights at scene start | PointLight removed; pad emissiveIntensity raised from 0.6 → 1.1 to keep glow visible | Largest perf cost on iPad. 44 dynamic lights blew the GPU light budget. |
+| Buy pad sprite labels | All 44 sprites visible always, all animated per-frame (sin bob) | Hidden by default; toggled visible only when player within 6 units (`NEAR2 = 36`); animation only runs within 4.5 units (`ANIM2 = 20.25`); visibility only flipped on boundary crossing (no per-frame setter) | Eliminates the screen-space label pile-up and removes 88 per-frame sin calls (44 sprites × 2 props) when player is far from pads. |
+| Interior `AmbientLight` | `(0xFFF0E8, 0.8)` | `(0xFFE8DC, 0.42)` | Walls were rendering pure white. Lower ambient lets blush 0xF2D4CC actually show. |
+| Interior `DirectionalLight` (fill) | intensity `0.5` | intensity `0.28` | Same — too much top-down light blew out wall color. |
+| Window `PointLight` ×2 | `(0xFFD4A0, 0.9, range 14)` each | `(0xFFD4A0, 0.45, range 12)` each | Window glow was overpowering the room and tinting walls amber. |
+| Room glow `PointLight` | `(0xFFE8D8, 0.4, range 30)` | `(0xFFE8D8, 0.18, range 26)` | Overall scene was over-lit, killing color depth. |
+| `glv2Chandelier` Y-positions | Stem y=3.75 (height 4.5, so spans 1.5–6); rings at y=2.2/2.8/3.3; crystals at y=1.9/2.55 | Stem y=5.0 (height 2.0, spans 4.0–6.0 = ceiling-anchored); rings at y=4.0/4.45/4.8; crystals at y=3.75/4.25 | Chandelier was rendering as a floor cake-stand. Now actually hangs from the ceiling medallion. Light intensity also dialed 1.8→1.4 since walls are darker now. |
+
+### Files Touched
+
+- `games/wicked-tycoon/index.html` — only file changed
+- Sections edited: `_spawnBuyPad` (~L1130), `update()` animation loop (~L1295), `buildWorld` interior branch (~L890), `buildInteriorRoom` window/glow lights (~L1068), `glv2Chandelier` (~L2071)
+
+### What Was Intentionally NOT Changed
+
+- Bed geometry — code inspection shows correct silhouette (frame + arched headboard + footboard + 4 legs). Visibility issue was lighting, not geometry. Re-evaluate after seeing iteration-1 build live.
+- Wand stand — pedestal/dome/wand all correctly stacked y=0.05 → y=1.93 with hemisphere dome at y=1.18. Same lighting note applies.
+- Fireplace — surround box + mantel + 9-sphere flame grid + firebox already match spec. Lighting fix should let it read.
+- Per-piece scale or zone positions — no `pos:` values in the buildings array touched. All 44 piece coordinates unchanged.
+- Save schema, world key, mailbox economy, home-page registry — untouched.
+
+### Acceptance Tests for Iteration 1
+
+1. Cold-load Glinda's Bubble Palace on iPad Safari with no save data → all 44 pads visible, but only ~3–5 price labels at any one time depending on player position.
+2. Walking around the room reveals labels naturally as you approach pads; far-away pads show as glowing pink discs only.
+3. Walls visibly blush rose, not white.
+4. Buy the Grand Chandelier (`💎 1500✦`) → it appears hanging near the ceiling, not on the floor.
+5. Buy the Wand Stand (`🪄 8000✦`) → pulsing pink light still works (animation loop unchanged).
+6. Buying any item still removes its pad with the existing spring spawn animation (untouched).
+7. No regressions to other 3 worlds (Elphaba/Shiz/Emerald City use the non-interior branch — unaffected).
+
+### Known Follow-ups (Not in This Iteration)
+
+- If walls still read white after lighting reduction, may need to reduce window emissiveIntensity on the pane material itself (currently 0.55).
+- Bed silhouette readability — verify with screenshot after iteration 1; if still unclear, add a thin dark outline or boost mattress contrast.
+- Fireplace should glow warmer at night — possibly add subtle flicker via PointLight intensity sin in update loop.
+
+### Commit
+
+`feat: Glinda v2 iteration 1 — perf fix, label gating, lighting, chandelier ceiling-mount` (commit hash recorded after push)
+
