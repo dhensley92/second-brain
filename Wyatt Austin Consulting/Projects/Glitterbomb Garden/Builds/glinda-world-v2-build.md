@@ -9,6 +9,8 @@ iterations:
   - { date: 2026-04-25, commit: 2866df8, by: Fiyero, scope: initial 44-piece build }
   - { date: 2026-04-26, commit: 8b30374,  by: Wizard (direct patch), scope: founder feedback — perf, lighting, chandelier }
   - { date: 2026-04-26, commit: bf98803,  by: Wizard (direct patch), scope: lighting tune, label-by-count, +8 pieces, 2x income, chandelier detail }
+  - { date: 2026-04-26, commit: daa79a4,  by: Wizard (direct patch), scope: 4x more income (8x total — 100 ozonians/sec target) }
+  - { date: 2026-04-26, commit: 45aa0a8,  by: Wizard (direct patch), scope: procedural textures — parquet floor, damask walls, marble fireplace, velvet upholstery }
 game-file: /Users/danahensley/Desktop/glitterbomb-garden/games/wicked-tycoon/index.html
 ---
 

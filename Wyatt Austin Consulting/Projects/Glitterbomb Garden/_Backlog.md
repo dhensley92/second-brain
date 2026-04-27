@@ -8,7 +8,9 @@ _No active tasks — all pipeline work complete_
 
 | # | Task | Shipped | Notes |
 |---|------|---------|-------|
+| WYA-23 | Glinda v2 Iteration 3a — procedural canvas textures (parquet, wallpaper, marble, velvet) | 2026-04-26 | Direct patch by Wizard. 6 procedural textures applied to floor/walls/ceiling/fireplace/chaise/drapes/side tables. Commit 45aa0a8. |
 | WYA-22 | Glinda v2 Iteration 2 — lighting tune, +8 pieces, 2x income, chandelier detail | 2026-04-26 | Direct patch by Wizard. Pads now 52 (was 44). See `Designs/glinda-world-v2-iteration-2.md`. Commit bf98803. |
+| —     | Glinda v2 income 4x bump (8x total from spec) | 2026-04-26 | Tweak per founder request — ~100 ozonians/sec felt pace. Commit daa79a4. |
 | WYA-21 | Glinda v2 Iteration 1 — perf, labels, lighting, chandelier | 2026-04-26 | Direct patch by Wizard. Founder feedback path A. See `Designs/glinda-world-v2-iteration-1.md` and Builds doc. |
 | WYA-20 | QA: Glinda World v2 — Boq sign-off | 2026-04-25 | All 9 checklist points passed |
 | WYA-19 | BUILD: Glinda World v2 interior room | 2026-04-25 | 44 pieces, 8 zones, interior mode — commit 2866df8 |
