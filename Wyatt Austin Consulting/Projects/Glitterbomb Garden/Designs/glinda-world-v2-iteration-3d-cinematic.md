@@ -1,12 +1,15 @@
 ---
 project: Glitterbomb Garden
 title: Glinda World v2 — Iteration 3d (Cinematic Overhaul)
-status: in-progress
+status: shipped
 priority: high
 parent-spec: glinda-world-v2.md
 parent-iteration: glinda-world-v2-iteration-3c-fixes.md
 author: Founder (Dana) — captured by Wizard
 created: 2026-04-28
+shipped: 2026-04-28
+commit: fe6945c
+path-taken: A (direct patch by Wizard)
 target-aesthetic: AI-generated reference image of pink Glinda dorm room with cinematic lighting, gold accents, neon signs, layered lounge
 ---
 
@@ -114,4 +117,47 @@ These are documented as iter-4 candidates if founder wants to push further after
 
 ## Update Log
 
-This section will be updated as iter-3d implementation progresses.
+### Shipped 2026-04-28 — commit `fe6945c`
+
+**Lever 1 — Cinematic Lighting (50% of look) — DONE**
+- Ambient: warm cream 0xFFEFE0/0.62 → soft pink 0xFFE0F0/0.55
+- Replaced fill DirectionalLight with: warm gold key (0xFFF5D7, 1.05) + cool pink rim (0xFFB8D4, 0.35)
+- `castShadow = true` + 2048×2048 shadow map + tuned camera bounds
+- Renderer shadow map enabled with PCFSoftShadowMap
+- Window PointLights bumped to 0.85 intensity, range 16
+- Room glow shifted to pink (0xFFC8DC, 0.42)
+- Three new per-zone accent PointLights: bed (pink), vanity (gold), fireplace (amber)
+
+**Lever 2 — Materials (40% of look) — DONE**
+- Floor parquet: roughness 0.55 → 0.22, metalness 0.05 → 0.18, envMapIntensity 1.0
+- Window panes: emissive intensity 0.55 → 1.6, color 0xFFE8C8 (bloom-friendly)
+
+**Lever 5 — WOW Elements (sells it) — DONE**
+- 350-particle sparkle system across upper interior (PointsMaterial, additive blending)
+- Sparkle drift hook in update loop (Y-rotation + sin vertical wobble)
+- Neon "G" sign on back wall between windows (emissive torus + crossbar + dark backing)
+- Pink wash PointLight from neon onto wall, with sin flicker + random dropout
+
+**NOT in iter-3d (deferred to iter-4 if pursued)**
+- Bloom post-processing — judged not worth it: r128 examples need extra script tag, and the bright emissives + sparkles deliver most of the "magic glow" without it
+- Triple ceiling height — would break layouts + player bounds
+- Curved walls — full architecture rebuild
+- Second-level balcony/staircase
+- GLB model imports
+
+### Acceptance Verification (pending playtest)
+
+Founder to verify:
+1. Walls pink-blush, not white or brown
+2. Floor subtly reflects bright objects
+3. Gold accents look more metallic
+4. Sparkle particles visible drifting in upper room
+5. Neon "G" visible on back wall, flickering
+6. Bed area, vanity, fireplace each get visible accent lighting
+7. Frame rate ≥30fps on iPad with 52/52 built
+
+If acceptance passes → next iteration is founder's choice between:
+- iter-4a: more new pieces (gramophone, trunk stack, dress form mannequin)
+- iter-4b: architectural drama (taller ceiling, arched windows, balcony)
+- iter-4c: GLB asset pipeline (real 3D models for hero pieces)
+
