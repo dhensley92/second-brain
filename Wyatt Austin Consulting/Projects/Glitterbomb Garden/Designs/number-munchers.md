@@ -47,13 +47,30 @@ The classic 1986 game is the proven hook. The retro Apple IIe aesthetic (deep pu
 - Always starts at the center cell `(2, 2)` on level start
 - Center cell is auto-eaten so the player isn't punished for spawning on a wrong-rule cell
 
-### Input — Touch-First
-Original: arrow keys to move + spacebar to munch. iPad has no keyboard, so the simplification is:
-- **Tap any of the 4 adjacent cells** → muncher moves there AND auto-munches whatever is in that cell, in one motion
-- Tapping a non-adjacent cell shows a status message (no penalty)
-- Tapping the muncher's own cell does nothing
+### Input — Classic Move/Munch Split (revised 2026-04-28, commit `db773b2`)
 
-Keyboard fallback for laptops: arrow keys / WASD (no spacebar — direct move-and-munch).
+Original 1986 game: arrows move freely around the entire board, spacebar munches the current cell. Founder asked to keep that classic feel rather than collapse move+munch into a single action.
+
+**iPad / touch:**
+- **Single tap an adjacent cell** → muncher walks there, no eat
+- **Double tap the muncher's own cell** → munch in place
+- **Double tap an adjacent cell** → walk + munch in one motion
+- 380ms double-tap detection window, tracked per-cell
+
+**Keyboard / laptop:**
+- **Arrow keys or WASD** → walk one cell, no eat
+- **SPACE or ENTER** → munch the cell muncher is currently on
+
+The status bar at the bottom of the grid teaches the rhythm contextually:
+- After a single tap → "Double-tap to munch!"
+- After an arrow-key move → "Press SPACE to munch this square."
+- On a wrong eat → "BLECH! That was not [rule]."
+- On a correct eat → "YUM! +[points]"
+
+Internally `moveMuncherTo()` was split into a pure-movement step plus a separate `munchHere()` function. Both touch and keyboard paths share `munchHere()` so eat logic stays in one place.
+
+#### Why this matters
+Walking the whole board between munches is part of the classic game's strategy — you scout the board for valid cells before committing. The earlier merged-move-and-munch approach forced commitment on every step, which made cautious play impossible and turned the game into a coin flip on each tap.
 
 ### Lives & Score
 - 3 lives at start, shown as small green muncher dots in the HUD
@@ -158,6 +175,7 @@ To add: extend the `LEVELS` array with a new rule + value generators. No core ga
 - This is the first NEW game added since launch (April 2026); validates the registry pattern works
 - Future games (Spelling Garden? Spanish Sprouts? Story Builder?) follow the same shape: drop a folder under `games/<slug>/`, add one row to the GAMES registry
 
-## Commit
+## Commits
 
-[`cbe1244`](https://github.com/dhensley92/glitterbomb-garden/commit/cbe1244) — `feat: add Number Munchers — 2D grid math game (10 levels)`. 596 insertions across 2 files (game + registry update). Live on Cloudflare ~60s after push.
+- [`cbe1244`](https://github.com/dhensley92/glitterbomb-garden/commit/cbe1244) — initial Number Munchers ship (596 insertions across game + registry update)
+- [`db773b2`](https://github.com/dhensley92/glitterbomb-garden/commit/db773b2) — input-model fix: separate walk from munch (classic feel)

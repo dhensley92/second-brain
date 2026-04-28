@@ -9,6 +9,7 @@ _No active tasks — all pipeline work complete_
 | # | Task | Shipped | Notes |
 |---|------|---------|-------|
 | WYA-23 | Glinda v2 Iteration 3a — procedural canvas textures (parquet, wallpaper, marble, velvet) | 2026-04-26 | Direct patch by Wizard. 6 procedural textures applied to floor/walls/ceiling/fireplace/chaise/drapes/side tables. Commit 45aa0a8. |
+| WYA-28 | Number Munchers input fix — separate walk from munch (classic feel) | 2026-04-28 | Direct patch by Wizard. Single tap walks, double tap munches. Spacebar munches on keyboard. Commit db773b2. |
 | WYA-27 | NEW GAME: Number Munchers — 2D grid math game, 10 levels, retro Apple IIe style | 2026-04-28 | Direct patch by Wizard. Second game in arcade. Commit cbe1244. See `Designs/number-munchers.md`. |
 | WYA-26 | Glinda v2 Iter-3d — cinematic overhaul (lighting + materials + sparkles + neon G) | 2026-04-28 | Direct patch by Wizard. Commit fe6945c. See `Designs/glinda-world-v2-iteration-3d-cinematic.md`. |
 | WYA-25 | Glinda v2 Iter-3c-fixes — vanity stool / brushes / jewellery / mantle décor anchored | 2026-04-27 | Direct patch by Wizard. Commit c39d7ef. See `Designs/glinda-world-v2-iteration-3c-fixes.md`. |
