@@ -11,14 +11,10 @@
             "id": "d3d2efa7a3ee0876",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Wyatt Austin Consulting/Projects/Glitterbomb Garden/Designs/number-munchers.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "number-munchers"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -186,6 +182,7 @@
   },
   "active": "d3d2efa7a3ee0876",
   "lastOpenFiles": [
+    "Untitled.canvas",
     "Wyatt Austin Consulting/Projects/Glitterbomb Garden/Designs/number-munchers.md",
     "Wyatt Austin Consulting/Projects/Glitterbomb Garden/Designs/glinda-world-v2-iteration-3d-cinematic.md",
     "Wyatt Austin Consulting/Projects/Glitterbomb Garden/Designs/glinda-world-v2-iteration-3c-fixes.md",
