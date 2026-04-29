@@ -11,10 +11,14 @@
             "id": "d3d2efa7a3ee0876",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Wyatt Austin Consulting/Projects/Glitterbomb Garden/Designs/sparkle-snake.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "sparkle-snake"
             }
           }
         ]
